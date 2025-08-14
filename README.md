@@ -1,6 +1,6 @@
 # CircuitLang — An embeddable DSL (Python library) for describing circuits, components, and PCB
 
-![中文文档](https://github.com/guangyiliushan/circuit-lang/docs)
+![中文文档](docs/README.zh-CN.md)
 
 
 Status: Proof-of-Concept → Iterating (Python-first, export → KiCad/Netlist/BOM/PCB rules)
@@ -31,7 +31,7 @@ Read this in Chinese: docs/README.zh-CN.md
 
 Below is a minimal example of the intended experience (to be implemented):
 ```python
-from circuitlang import PCB, stdlib
+from circuit_lang import PCB, stdlib
 
 pcb = PCB("env_board")
 # Add MCU, sensor and pull-ups (API subject to change)
@@ -66,8 +66,8 @@ Future options include porting to Java/Kotlin (static typing, compile-time check
 
 ## Roadmap & Participation
 
-- Roadmap and acceptance criteria: see IMPLEMENTATION_GOALS.md (currently in Chinese)
-- Developer guide (extension points, tests, CI): see DEVELOPER_GUIDE.md (currently in Chinese)
+- Roadmap and acceptance criteria: see docs/en/GOALS.md (Chinese version in docs/zh-CN/GOALS,zh-CN.md)
+- Developer guide (extension points, tests, CI): see docs/en/GUIDE.md (Chinese version in docs/zh-CN/GUIDE.zh-CN.md)
 - Contributions welcome via PR/Issues. Please include background, solution, impact, and QA steps in PRs.
 
 ## Contributing
